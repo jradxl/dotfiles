@@ -97,7 +97,8 @@ check-nvm() {
             echo "No upgrade of NVM needed"
         else
             echo "Upgrading NVM"
-            wget -qO- "https://raw.githubusercontent.com/nvm-sh/nvm/$NVM_LATEST/install.sh" | bash
+            #wget -qO- "https://raw.githubusercontent.com/nvm-sh/nvm/$NVM_LATEST/install.sh" | bash
+            PROFILE=/dev/null bash -c 'curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/$NVM_LATEST/install.sh | bash'
             echo "Upgrading NPM"
             nvm install --latest-npm
         fi

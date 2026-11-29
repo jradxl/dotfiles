@@ -94,7 +94,8 @@ if [[ -f "$NVM_DIR/nvm.sh" ]]; then
     echo "NVM already installed"
 else
     echo "Installing NVM"
-    wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/$NVM_LATEST/install.sh | bash
+    #wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/$NVM_LATEST/install.sh | bash
+    PROFILE=/dev/null bash -c 'curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/$NVM_LATEST/install.sh | bash'
 fi
 
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
