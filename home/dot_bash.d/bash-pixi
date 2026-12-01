@@ -6,7 +6,7 @@ if [[ -d "$HOME/.pixi" ]]; then
     pathmunge "$HOME/.pixi/bin"
     if [[  $(command -v pixi) ]]; then
         echo "PIXI installed: $($HOME/.pixi/bin/pixi --version)"
-        ##eval "$(pixi shell-hook --shell `zsh` )"
+        ##NEEDS toml eval "$(pixi shell-hook --shell `bash` )"
     else
         echo "No PIXI utility installed."
     fi
